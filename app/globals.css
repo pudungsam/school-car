@@ -31,3 +31,5 @@
 .admin-filters>.search-download{grid-column:1/-1;justify-self:end}
 
 @media(min-width:801px){.admin-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.detail-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}.detail-cancel{background:#fff0ef;color:#a33030;border-radius:24px;padding:13px 20px;font-weight:600}
